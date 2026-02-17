@@ -1,0 +1,9 @@
+version: "1"
+
+build: ./
+
+services:
+  app.jar:
+    image: ./
+    ports:
+      - '8080:8080'

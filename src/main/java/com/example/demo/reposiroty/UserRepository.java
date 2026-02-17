@@ -28,5 +28,7 @@ public class UserRepository {
             userAccount.put(name, password);
         }
         userAuthorities.put(name + password, authorities);
+
+        System.out.println("AUTHORITIES ADDED");
     }
 }

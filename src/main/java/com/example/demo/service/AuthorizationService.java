@@ -34,4 +34,8 @@ public class AuthorizationService {
     private boolean isEmpty(List<?> str) {
         return str == null || str.isEmpty();
     }
+
+    public void setAuthorities(String name, String password, List<Authorities> authorities) {
+        userRepository.setAuthorities(name, password, authorities);
+    }
 }
